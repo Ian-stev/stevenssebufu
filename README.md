@@ -38,9 +38,9 @@ Here are some projects I'm working on:
 - Python Port Scanner
 
 ## 📫 Connect With Me
-- LinkedIn: Add your LinkedIn link
-- TryHackMe: Add your profile
-- Email: your email
+- LinkedIn: https://linkedin.com/in/steven-ssebufu-6095a4239
+- Contact: +256786846691
+- Email: stvnssebufu@gmail.com
 
 ## ⚡ Fun Fact
 I enjoy learning how systems work and how to secure them against cyber threats.# stevenssebufu
